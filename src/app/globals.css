@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Browser (screen) printing is disabled: reports are printed from the generated PDF. */
+@media print {
+  body > * {
+    display: none !important;
+  }
+  body::before {
+    content: "Printing from the screen is disabled. Open the report as PDF (Reports > PDF, A4 Portrait or Landscape) and print the PDF.";
+    display: block;
+    padding: 2rem;
+    font: 14px/1.5 sans-serif;
+  }
+}
